@@ -200,9 +200,7 @@ ul {
 }
 
 .site-header.scrolled {
-  background-color: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background-color: rgba(255, 255, 255, 0.98);
   color: var(--text-primary);
   border-bottom-color: var(--border-subtle);
 }
@@ -617,7 +615,7 @@ ul {
 
 .clients-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1.5rem;
 }
 
@@ -1124,6 +1122,9 @@ ul {
   .primary-nav {
     position: fixed;
     inset: 0;
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
     background-color: rgba(14, 14, 14, 0.98);
     color: var(--text-inverse);
     display: flex;
